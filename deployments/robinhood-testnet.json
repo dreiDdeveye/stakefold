@@ -1,0 +1,38 @@
+{
+  "environment": "testnet",
+  "chainId": 46630,
+  "rpcUrl": "https://rpc.testnet.chain.robinhood.com",
+  "explorerUrl": "https://explorer.testnet.chain.robinhood.com",
+  "deployer": "0x49C790db35274bcCB74446c9311c0Aa4d8d0B144",
+  "token": "0x948cc9b5004967074b07dded9dcb59b8e91200c9",
+  "vault": "0x2cbd6803f24b41e0ffc841fcde039bd068167891",
+  "rewardPoolStf": "100000",
+  "deployedAt": "2026-08-11T14:51:29.176Z",
+  "deploymentBlock": 99579995,
+  "tokenDeploymentBlock": 99579995,
+  "vaultDeploymentBlock": 99580004,
+  "transactions": {
+    "tokenDeployment": "0x51605db625ea12a1402d7e259c7c2225c5e20168217f4d691a0c7a865da9bddc",
+    "vaultDeployment": "0x357c1dae07872d0bb23670b38738a59b8b30804e1b99d0c22109d5193f3ed5b3",
+    "rewardApproval": "0x1adab14851929255cd0459336c6196edb831ffc41b67036be3a20e59934fd48e",
+    "rewardFunding": "0xa55709629b12f592f50494d837eb817f27216a739b246c54a1fef93a6da40b07"
+  },
+  "verification": {
+    "verifiedAt": "2026-08-11T14:53:09.224Z",
+    "faucetClaim": "0xd3b272006aedab4b018d8d5570c3710cee6c03d4f7bacef39876aa59d661a9db",
+    "approval": "0x587396acfb217d1200190482615f424104c73a0919daff7e5262084fbbb113ee",
+    "stake": "0x72f5a836798d4d9d781e30298b5bdf8a70bbf7d51bf645b0a357cf0359846f54",
+    "rewardClaim": "0x0f920042430b33f1bf2ed157da3ef610bbc1a5431267dc413cad13fe69b7f5c4",
+    "unstake": "0x8887d9a2a289375f7cda7676c608101182ddf6986b3a966273348e323979db37",
+    "finalRewardClaim": "0xf6a38c07515c01b61edd3b90e2d72d6415a12bf76ef78dc869eb9fe64fd71e43",
+    "assertions": {
+      "deployedBytecode": true,
+      "faucet": true,
+      "stakeBalance": "10 STF",
+      "earnedFromContractGreaterThanZero": true,
+      "claim": true,
+      "finalStake": "0 STF",
+      "finalEarned": "0 STF"
+    }
+  }
+}

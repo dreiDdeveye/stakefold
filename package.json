@@ -1,0 +1,35 @@
+{
+  "name": "stakefold-protocol",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0",
+    "build": "next build",
+    "start": "next start --hostname 0.0.0.0",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "contracts:compile": "node scripts/compile-contracts.mjs",
+    "deploy:testnet": "npm run contracts:compile && node --env-file-if-exists=.env.local scripts/deploy-testnet.mjs"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "5.101.4",
+    "framer-motion": "13.1.0",
+    "lucide-react": "1.31.0",
+    "next": "16.3.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "viem": "2.55.13",
+    "wagmi": "3.7.6"
+  },
+  "devDependencies": {
+    "@openzeppelin/contracts": "5.6.1",
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.3",
+    "solc": "0.8.36",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.8.2"
+  }
+}
